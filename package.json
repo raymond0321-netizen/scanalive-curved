@@ -1,0 +1,15 @@
+{
+  "name": "scanalive-curved",
+  "version": "0.1.0",
+  "private": true,
+  "description": "瓶身曲面（圓柱／圓錐）影像追蹤：一次開啟相機，掃到任何已設定的瓶身標籤就把影片沿著瓶身曲面播放",
+  "type": "module",
+  "scripts": {
+    "target": "node tools/make-target.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "license": "MIT"
+}

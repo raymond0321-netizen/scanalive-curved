@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>曲面影像追蹤 Scan</title>
+  <meta name="description" content="一次開啟相機，掃描到任何已設定好的瓶身標籤，影片就會沿著瓶身曲面自動播放">
+
+  <!-- Self-hosted open-source (MIT) runtime: A-Frame, the AR tracking engine (image targets:
+       flat / cylinder / cone) and its UI helpers. Licenses next to each file. -->
+  <script crossorigin="anonymous" src="external/scripts/aframe-1.5.0.min.js"></script>
+  <script src="external/engine/xr.js" async crossorigin="anonymous" data-preload-chunks="slam"></script>
+  <script src="external/ui/ui.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+  <div id="hint">
+    <span class="scan">將鏡頭對準瓶身標籤，慢慢轉動瓶子</span>
+    <span class="ok">已偵測到瓶身 ✓</span>
+  </div>
+  <button id="sound-toggle" type="button" hidden>🔇 點一下開聲音</button>
+  <div id="fullscreen-message"></div>
+
+  <!-- The scene lives in a <template> and is only inserted once the engine has loaded
+       (src/app.js), because the xrweb component reads window.XRE when the scene starts.
+       All campaign entities are created dynamically. -->
+  <template id="scene-template">
+  <a-scene
+    arui-gesture-detector
+    arui-loading
+    arui-runtime-error
+    renderer="colorManagement: true"
+    xrweb="disableWorldTracking: true"
+  >
+    <a-assets id="scanalive-assets"></a-assets>
+
+    <a-camera position="0 0 0" raycaster="objects: .cantap" cursor="fuse: false; rayOrigin: mouse;"></a-camera>
+    <a-light type="directional" intensity="0.6" position="1 1 1"></a-light>
+    <a-light type="ambient" intensity="0.8"></a-light>
+  </a-scene>
+  </template>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+
+</html>

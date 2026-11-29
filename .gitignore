@@ -1,0 +1,7 @@
+node_modules/
+dist/
+test/out/
+*.y4m
+# face / semantics models are not used by image targets
+external/xr/resources/*.tflite
+external/xr/xr-face.js

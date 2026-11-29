@@ -1,0 +1,30 @@
+{
+  "campaigns": [
+    {
+      "id": "sticker",
+      "name": "sticker",
+      "title": "瓶身貼紙",
+      "type": "CYLINDER",
+      "imagePath": "image-targets/sticker_luminance.jpg",
+      "properties": {
+        "left": 0,
+        "top": 43,
+        "width": 644,
+        "height": 859,
+        "isRotated": false,
+        "originalWidth": 644,
+        "originalHeight": 944,
+        "targetCircumferenceTop": 60,
+        "cylinderCircumferenceTop": 204,
+        "cylinderCircumferenceBottom": 204,
+        "cylinderSideLength": 87.95031055900621,
+        "arcAngle": 105.88235294117648,
+        "coniness": 0,
+        "inputMode": "ADVANCED",
+        "unit": "mm"
+      },
+      "video_url": "videos/sticker-ad.mp4",
+      "wrap": "label"
+    }
+  ]
+}

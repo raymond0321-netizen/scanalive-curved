@@ -1,0 +1,31 @@
+{
+  "imagePath": "image-targets/babulong_luminance.png",
+  "metadata": null,
+  "name": "babulong",
+  "type": "CYLINDER",
+  "properties": {
+    "left": 0,
+    "top": 7,
+    "width": 1121,
+    "height": 1495,
+    "isRotated": false,
+    "originalWidth": 1121,
+    "originalHeight": 1508,
+    "targetCircumferenceTop": 448.2,
+    "cylinderCircumferenceTop": 1438.85,
+    "cylinderCircumferenceBottom": 1438.85,
+    "cylinderSideLength": 602.9309545049063,
+    "arcAngle": 112.13955589533307,
+    "coniness": 0,
+    "inputMode": "ADVANCED",
+    "unit": "mm"
+  },
+  "resources": {
+    "originalImage": "babulong_original.png",
+    "croppedImage": "babulong_cropped.png",
+    "thumbnailImage": "babulong_thumbnail.png",
+    "luminanceImage": "babulong_luminance.png"
+  },
+  "created": 1795886582643,
+  "updated": 1795886582643
+}

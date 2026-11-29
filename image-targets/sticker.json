@@ -1,0 +1,31 @@
+{
+  "imagePath": "image-targets/sticker_luminance.jpg",
+  "metadata": null,
+  "name": "sticker",
+  "type": "CYLINDER",
+  "properties": {
+    "left": 0,
+    "top": 43,
+    "width": 644,
+    "height": 859,
+    "isRotated": false,
+    "originalWidth": 644,
+    "originalHeight": 944,
+    "targetCircumferenceTop": 60,
+    "cylinderCircumferenceTop": 204,
+    "cylinderCircumferenceBottom": 204,
+    "cylinderSideLength": 87.95031055900621,
+    "arcAngle": 105.88235294117648,
+    "coniness": 0,
+    "inputMode": "ADVANCED",
+    "unit": "mm"
+  },
+  "resources": {
+    "originalImage": "sticker_original.jpg",
+    "croppedImage": "sticker_cropped.jpg",
+    "thumbnailImage": "sticker_thumbnail.jpg",
+    "luminanceImage": "sticker_luminance.jpg"
+  },
+  "created": 1795926378829,
+  "updated": 1795926378829
+}
