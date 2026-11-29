@@ -63,3 +63,6 @@ body { margin: 0; overflow: hidden; }
 }
 @keyframes nudge { 50% { transform: translate(4px, -4px); } }
 @media (prefers-reduced-motion: reduce) { .open-in-browser-arrow { animation: none; } }
+
+/* No "Enter VR / AR" buttons (they also covered the share button in the photo preview). */
+.a-enter-vr, .a-enter-ar, .a-enter-vr-button, .a-enter-ar-button { display: none !important; }
